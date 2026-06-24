@@ -1,0 +1,15 @@
+.main-container-text{
+  padding : 20px ; 
+  border : 2px solid black  ;
+  width: fit-content;
+  margin : 20px ; 
+  cursor : pointer ; 
+}
+
+.feature-one-app{
+  padding : 20px ; 
+  border : 2px solid black  ;
+  width: fit-content;
+   margin : 20px ; 
+   cursor : pointer ; 
+}

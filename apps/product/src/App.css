@@ -1,0 +1,14 @@
+.product-page{
+  height : 100% ; 
+  width: 100%;
+  padding : 20px ; 
+  display : flex ; 
+  gap : 20px ; 
+  flex-wrap: wrap;
+}
+
+.product-card{
+  height : 200px ; 
+  width : 200px ; 
+  border : 1px solid black ; 
+}
